@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Morning study",
+    "start": "07:00",
+    "end": "09:00",
+    "category": "study"
+  },
+  {
+    "title": "Deep work - coding",
+    "start": "09:30",
+    "end": "11:30",
+    "category": "focus"
+  },
+  {
+    "title": "Lunch + walk",
+    "start": "13:00",
+    "end": "14:00",
+    "category": "break"
+  },
+  {
+    "title": "Gym",
+    "start": "17:00",
+    "end": "18:00",
+    "category": "health"
+  }
+]
